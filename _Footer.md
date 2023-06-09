@@ -1,0 +1,1 @@
+Special HUGE thank you to all the nerdy people before me that has allowed this creation to happen. Without your code, mine wouldn't work. Thank you to all the great creators out there that share knowledge, code, experience, and inspiration. Keep the video's coming, I'm watching.
