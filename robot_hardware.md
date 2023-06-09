@@ -13,8 +13,14 @@ Hardware:
 * 2x RPLidar A1's
 * Logitech 922 webcam with stereo microphone (rear facing)
 * 7" LCD monitor with speakers that operate over HDMI
-* 4x Ryobi 18v 3Ah cordless drill batteries wired series/parallel for 6Ah at 39v
+* 4x Ryhobi 18v 3Ah cordless drill batteries wired series/parallel for 6Ah at 39v
 * RealSense D435i for 3d mapping and obstacle avoidance and IMU data
+* USB and serial isolation modules
+* Servo's for pan/tilt of nose cam
+* Beitian BN-880 GPS
+* DHT-11
+* 3x HC-SR04 sensors
+* RC car transmitter/receiver
 
 Planned Additions:
 * LED Lighting
